@@ -1,4 +1,6 @@
-# Longeron
+# LONGERON
+
+Language Oriented Notation, Geometry, Execution, Requirements, Optimization, and Navigation is a Python package that defines, exports, imports, and executes SysML v2 models.
 
 [![PyPI](https://img.shields.io/pypi/v/longeron)](https://pypi.org/project/longeron/)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](https://pypi.org/project/longeron/)
